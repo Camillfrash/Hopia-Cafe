@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Products | Hopia Cafe</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://i.pinimg.com/1200x/3e/8e/ff/3e8eff41f148be7bd18f1b4387abdf83.jpg" alt="Logo" width="60" height="45" class="rounded-circle me-2">
+        Hopia Cafe
+      </a>
+      <div class="d-flex align-items-center">
+        <a href="cart.html" class="btn btn-outline-primary position-relative me-2">
+          <i class="bi bi-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- NAV PILLS -->
+  <ul class="nav nav-pills justify-content-center my-3 pills-sticky">
+    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+    <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  </ul>
+
+  <main class="container my-5">
+    <h2 class="title text-center mb-4">Main Products</h2>
+
+    <div class="row g-4">
+      <!-- Ube Hopia -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="hopia_ube.html"><img src="https://i.postimg.cc/2838PSqz/Ube-Hopia.png" alt="Ube Hopia" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="hopia_ube.html" class="product-link">Ube Hopia</a></h5>
+          <p class="price mb-2">$10.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Ube Hopia" data-price="10" data-img="https://i.postimg.cc/2838PSqz/Ube-Hopia.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Monggo Hopia -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="hopia_monggo.html"><img src="https://i.postimg.cc/MK4KxJR8/Monggo-Hopia.png" alt="Mongo Hopia" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="hopia_monggo.html" class="product-link">Monggo Hopia</a></h5>
+          <p class="price mb-2">$10.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Mongo Hopia" data-price="10" data-img="https://i.postimg.cc/MK4KxJR8/Monggo-Hopia.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Baboy Hopia -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="hopia_baboy.html"><img src="https://i.postimg.cc/x81Tj0tj/Baboy-Hopia.png" alt="Baboy Hopia" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="hopia_baboy.html" class="product-link">Baboy Hopia</a></h5>
+          <p class="price mb-2">$10.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Baboy Hopia" data-price="10"  data-img="https://i.postimg.cc/x81Tj0tj/Baboy-Hopia.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Langka Hopia -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="hopia_langka.html"><img src="https://i.postimg.cc/65S5wxRK/Langka-Hopia.png" alt="Langka Hopia" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="hopia_langka.html" class="product-link">Langka Hopia</a></h5>
+          <p class="price mb-2">$10.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Langka Hopia" data-price="10" data-img="https://i.postimg.cc/65S5wxRK/Langka-Hopia.png">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drinks -->
+    <h2 class="title text-center my-5">Drinks</h2>
+
+    <!-- Sikwate -->
+    <div class="row g-4">
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="drinks_sikwate.html"><img src="https://i.postimg.cc/43fbp04L/Sikwate.png" alt="Sikwate" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="drinks_sikwate.html" class="product-link">Sikwate</a></h5>
+          <p class="price mb-2">$15.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Sikwate" data-price="15"  data-img="https://i.postimg.cc/43fbp04L/Sikwate.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Kape Barako -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="drinks_kape-barako.html"><img src="https://i.postimg.cc/FR1yBJLs/Kape-Barako.png" alt="Kapeng Barako" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="drinks_kape-barako.html" class="product-link">Kapeng Barako</a></h5>
+          <p class="price mb-2">$15.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Kapeng Barako" data-price="15"  data-img="https://i.postimg.cc/FR1yBJLs/Kape-Barako.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- New Products -->
+       <h2 class="title text-center my-5">New Products</h2>
+
+       <!-- Kutsinta -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="new_kutsinta.html"><img src="https://i.postimg.cc/kDr1FyDT/kutsinta.png" alt="Kutsinta" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="new_kutsinta.html" class="product-link">Kutsinta</a></h5>
+          <p class="price mb-2">$15.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Kutsinta" data-price="15"  data-img="https://i.postimg.cc/kDr1FyDT/kutsinta.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Piaya -->
+      <div class="col-md-3 col-sm-6">
+        <div class="product-card text-center">
+          <a href="new_piaya.html"><img src="https://i.postimg.cc/XXMHcgXv/piaya.png" alt="Piaya" class="img-fluid rounded mb-2"></a>
+          <h5 class="mb-1"><a href="new_piaya.html" class="product-link">Piaya</a></h5>
+          <p class="price mb-2">$15.00</p>
+          <div class="rating mb-2"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <button class="btn btn-outline-dark add-to-cart" data-name="Piaya" data-price="15"  data-img="https://i.postimg.cc/XXMHcgXv/piaya.png">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- add more cards as needed -->
+    </div>
+  </main>
+
+    <footer class="footer">
+    <div class="container text-center py-4">
+      <p class="mb-2">© 2025 <strong>Hopia Cafe</strong> | Baked with love in New York</p>
+      <div class="social-links">
+        <a href="#" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" target="_blank" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+      </div>
+      <p class="mt-2 small text-muted">@HopiaCafe</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

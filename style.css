@@ -1,0 +1,405 @@
+/* Base */
+:root{
+  --bg: #fff8f0;
+  --cream: #ffedd5;
+  --orange: #d97706;
+  --brown: #5c3b09;
+  --accent: #fbbf24;
+}
+
+*{box-sizing:border-box}
+/* =====================================
+   FONT SYSTEM — Elegant & Chic Consistency
+===================================== */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--brown);
+  font-weight: 400;
+  animation: fadeIn 0.7s ease-in;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Headings, titles, navbar brand — elegant serif */
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.title,
+.section-title {
+  font-family: 'Poppins', serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--brown);
+}
+
+/* Body text, buttons, paragraphs — clean sans-serif */
+p, li, a, button, input, textarea, label, span {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Emphasized parts — uppercase bold look for strong visual anchors */
+strong, b, .highlight {
+  font-weight: 600;
+  color: var(--orange);
+}
+
+/* Titles and headers stand out with subtle uppercase style */
+.title, .section-title {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+/* Navbar */
+.navbar{
+  background-color: var(--cream) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.navbar-brand{ font-weight:700; color:var(--brown) !important; }
+.pills-sticky{
+  position: sticky; top:70px; z-index:1020; background:var(--bg); padding:10px 0;
+  box-shadow:0 2px 6px rgba(0,0,0,0.06);
+}
+.nav-pills .nav-link{ color:var(--brown); border-radius:50px; margin:0 5px; }
+.nav-pills .nav-link.active{ background: var(--orange); color: #fff; }
+
+/* Hero */
+.hero-img{ border-radius:14px; box-shadow:0 8px 22px rgba(0,0,0,0.12); max-height:420px; object-fit:cover; }
+
+/* Footer */
+footer{
+  background: var(--cream); color: var(--brown); text-align:center; padding:14px 0; margin-top:40px;
+}
+
+/* Buttons */
+.btn-outline-dark{ border-color:var(--orange); color:var(--orange); }
+.btn-outline-dark:hover{ background:var(--orange); color:#fff; border-color:var(--orange); }
+.btn-warning{ background: var(--orange); border:none; color:#fff; }
+
+/* Products */
+.title{ font-size:1.6rem; color:var(--brown); font-weight:600; margin-bottom:1rem; text-align:center; position:relative; }
+.product-card{ background:#fff; border-radius:12px; padding:14px; box-shadow:0 4px 12px rgba(0,0,0,0.06); transition:transform .18s ease; }
+.product-card:hover{ transform:translateY(-6px); }
+.product-card img{ height:200px; object-fit:cover; border-radius:8px; }
+.price{ color:var(--orange); font-weight:700; }
+.rating i{ color:var(--accent); margin-right:4px; }
+
+/* Product detail */
+.single-product img{ max-width:100%; border-radius:12px; }
+.single-product h1{ color:var(--brown); margin-top:0; }
+
+/* Responsive tweaks */
+@media (max-width:768px){
+  .product-card img{ height:160px; }
+  .hero-img{ max-height:260px; }
+}
+
+.about-section img {
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-section h1 {
+  color: var(--brown);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  color: #5c3c0d;
+  line-height: 1.8;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.visit-us-section {
+  padding: 60px 0;
+}
+
+.visit-us-section .gallery-img {
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.location-info {
+  margin-top: 40px;
+  color: #5c3b09;
+}
+
+.location-info h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ========== OWNERS SECTION ========== */
+.owners-section .card {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.owners-section .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.owners-section img {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+/* CART PAGE (Unified with Groupmate Design) */
+#cartContainer table {
+  border-collapse: collapse;
+  width: 100%;
+}
+#cartContainer th {
+  background-color: var(--orange);
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+#cartContainer td, #cartContainer th {
+  vertical-align: middle;
+  padding: 12px;
+}
+#cartContainer img {
+  width: 90px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+#cartContainer .btn-outline-danger {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+#cartContainer .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+/* Table borders + spacing */
+.table {
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.table td input[type=number] {
+  width: 70px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+#contactForm input, #contactForm textarea {
+  border: 1px solid #f3d6b0;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out;
+}
+#contactForm input:focus, #contactForm textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 0.15rem rgba(217, 119, 6, 0.25);
+}
+#contactForm button {
+  background-color: var(--orange);
+  border: none;
+  color: #fff;
+  border-radius: 50px;
+}
+#contactForm button:hover {
+  background-color: #b45309;
+}
+
+/* -----------------------------
+   FONT UPGRADE (CHIC COMBO)
+------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* =====================================
+   FONT SYSTEM — Elegant & Chic Consistency
+===================================== */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--brown);
+  font-weight: 400;
+  animation: fadeIn 0.7s ease-in;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Headings, titles, navbar brand — elegant serif */
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.title,
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--brown);
+}
+
+/* Body text, buttons, paragraphs — clean sans-serif */
+p, li, a, button, input, textarea, label, span {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Emphasized parts — uppercase bold look for strong visual anchors */
+strong, b, .highlight {
+  font-weight: 600;
+  color: var(--orange);
+}
+
+/* Titles and headers stand out with subtle uppercase style */
+.title, .section-title {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+/* Smooth fade in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* -----------------------------
+   NAVBAR & BUTTON STYLING
+------------------------------*/
+.navbar {
+  transition: all 0.3s ease;
+}
+.navbar:hover {
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.btn-outline-dark, .btn-warning, .btn-outline-primary {
+  transition: all 0.25s ease;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+.btn-outline-dark:hover,
+.btn-warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(217, 119, 6, 0.2);
+}
+
+/* -----------------------------
+   CARD / PRODUCT ANIMATION
+------------------------------*/
+.product-card, .owners-section .card, .card {
+  transition: all 0.3s ease;
+}
+.product-card:hover,
+.owners-section .card:hover,
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Add a subtle hover zoom for product images */
+.product-card img, .gallery-img, .owners-section img {
+  transition: transform 0.4s ease;
+}
+.product-card:hover img, .owners-section .card:hover img, .gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* -----------------------------
+   CONTACT FORM MAGIC
+------------------------------*/
+#contactForm {
+  transition: all 0.4s ease;
+  border: 1px solid #f3d6b0;
+}
+#contactForm:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+#contactForm button {
+  position: relative;
+  overflow: hidden;
+}
+#contactForm button::after {
+  content: "";
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: rgba(255,255,255,0.3);
+  transition: all 0.4s ease;
+}
+#contactForm button:hover::after {
+  left: 100%;
+}
+
+/* -----------------------------
+   SECTION ANIMATION ENTRANCES
+------------------------------*/
+section, main {
+  animation: fadeUp 0.6s ease-in;
+}
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ===============================
+   FOOTER SECTION
+================================*/
+.footer {
+  background-color: var(--cream);
+  color: var(--brown);
+  font-family: 'Poppins', sans-serif;
+  border-top: 2px solid rgba(217, 119, 6, 0.1);
+  margin-top: 60px;
+  animation: fadeUp 0.6s ease;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+}
+
+.footer .social-links {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.footer .social-links a {
+  color: var(--brown);
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+}
+
+.footer .social-links a:hover {
+  color: var(--orange);
+  transform: translateY(-3px);
+}
+
+.footer .text-muted {
+  color: #8c6a29 !important;
+  font-size: 0.85rem;
+}
+
+.title::after, .section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--orange);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+

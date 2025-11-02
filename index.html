@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hopia Cafe</title>
+ 
+  <!-- Bootstrap & icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://i.pinimg.com/1200x/3e/8e/ff/3e8eff41f148be7bd18f1b4387abdf83.jpg" alt="Logo" width="60" height="45" class="rounded-circle me-2">
+        Hopia Cafe
+      </a>
+
+      <div class="d-flex align-items-center">
+        <a href="cart.html" class="btn btn-outline-primary position-relative me-2">
+          <i class="bi bi-cart"></i>
+          <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- NAV PILLS -->
+  <ul class="nav nav-pills justify-content-center my-3 pills-sticky">
+    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- HERO -->
+  <main class="container">
+    <div class="hero-section text-center my-4">
+      <img src="https://i.postimg.cc/cZwh4K08/HERO.png" alt="Featured Hopia" class="img-fluid hero-img" width="2000">
+    </div>
+
+    <section class="category-section text-center my-5">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <img src="https://i.pinimg.com/736x/45/9d/19/459d19cc60633838ac3dc6b93f88bc5f.jpg" class="img-fluid rounded mb-3" alt="Main products" width="350">
+          <h5>MAIN PRODUCTS</h5>
+          <a href="products.html" class="btn btn-outline-dark">VIEW ALL</a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="https://i.pinimg.com/1200x/9d/ea/46/9dea4655ff9f2bb7f35f952dbd527e87.jpg" class="img-fluid rounded mb-3" alt="Drinks" width="350">
+          <h5>DRINKS</h5>
+          <a href="products.html" class="btn btn-outline-dark">VIEW ALL</a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="https://i.pinimg.com/1200x/d6/a6/86/d6a6864195b7e719626a15bd0f077a49.jpg" class="img-fluid rounded mb-3" alt="New" width="350">
+          <h5>NEW PRODUCTS</h5>
+          <a href="products.html" class="btn btn-outline-dark">VIEW ALL</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container my-5">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center">
+          <img src="https://i.pinimg.com/736x/87/16/10/871610b4672b758403c87866b8b96c23.jpg" alt="Ube Cheese" class="img-fluid rounded shadow" width="450">
+        </div>
+        <div class="col-md-6">
+          <h3><strong>Soon To Be Available</strong></h3>
+          <div class="product-details mt-4">
+    <p>Get ready for a new bakery favorite! Our <strong>Ube Cheese Pandesal</strong> combines the pillowy softness of freshly baked pandesal with the rich, velvety flavor of <em>ube halaya</em> (purple yam) and a creamy melted cheese center. Sweet, salty, and irresistibly soft — every bite is a perfect balance of comfort and indulgence. Stay tuned — it’s baking soon!</p>
+
+    <h5>Ingredients</h5>
+    <p>Wheat flour, Purple yam (ube), Cheese, Sugar, Butter, Milk, Egg, Yeast, Salt</p>
+
+    <h5>Allergens</h5>
+    <p><strong>Contains:</strong> Wheat (gluten), Milk, Eggs, Cheese<br>
+    <strong>May contain traces of:</strong> Soy and Nuts (due to shared production equipment)</p>
+
+    <div class="coming-soon mt-3 p-3 text-center" style="background-color:#fff8f0;border:1px dashed #d97706;border-radius:8px;">
+      <strong>🥐 Coming Soon!</strong> — Freshly baked goodness will be available soon. Watch out for the launch of our Ube Cheese Pandesal!
+    </div>
+  </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-us-section container my-5">
+      <h2 class="section-title text-center">Visit Our Café</h2>
+      <p class="text-center mb-4">Drop by our warm & cozy space where Filipino-flavored treats meet NYC charm. We have Filipino books you can borrow!</p>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <img src="https://i.pinimg.com/1200x/33/2d/ce/332dceae6babe0b2e615a2015db7285f.jpg"
+              alt="Café Interior" class="img-fluid rounded gallery-img">
+        </div>
+        <div class="col-md-4">
+          <img src="https://i.pinimg.com/1200x/9f/de/2a/9fde2ad8277208137dfdf9d41fcc8dec.jpg"
+              alt="Bakery Counter" class="img-fluid rounded gallery-img">
+        </div>
+        <div class="col-md-4">
+          <img src="https://i.pinimg.com/1200x/4f/d3/d9/4fd3d98ccfa881878f1e78186f40f594.jpg"
+              alt="Coffee & Pastries" class="img-fluid rounded gallery-img">
+        </div>
+      </div>
+
+      <div class="location-info text-center mt-4">
+        <h3>📍 Our Location</h3>
+        <p>123 Roosevelt Ave., Suite 2B<br>
+          Woodside, Queens, NY 11377<br>
+          (In the heart of “Little Manila” 🍰🇵🇭)</p>
+        <p><strong>Opening Hours:</strong><br>
+          Mon–Fri: 8 AM – 8 PM<br>
+          Sat–Sun: 9 AM – 9 PM</p>
+        <a href="https://maps.app.goo.gl/uw6mdXHwEQGimPwUA" target="_blank" class="btn btn-outline-dark mt-2">Get Directions</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container text-center py-4">
+      <p class="mb-2">© 2025 <strong>Hopia Cafe</strong> | Baked with love in New York</p>
+      <div class="social-links">
+        <a href="#" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" target="_blank" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+      </div>
+      <p class="mt-2 small text-muted">@HopiaCafe</p>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
